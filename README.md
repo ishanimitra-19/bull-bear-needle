@@ -1,6 +1,6 @@
-# Bull/Bear Needle
+# Ambient Stock Market Gauge 
 
-A desk gauge that shows how the stock market is doing today, with no screen to read. An ESP32 fetches the S&P 500's percent change for the day and a servo swings a candlestick-shaped needle between BEAR and BULL on a 3D printed dial. The built-in display shows the ticker, price and exact percent change.
+Inspired by ticker tape, this is how to build a desk gauge that shows how the market is doing today. Using an ESP32, and fetching from a S&P 500 API, the gauge shows a percentage change for the day, updated live. The servo swings a candlestick-shaped needle between Bear and Bull on a dial, to show you the current market sentiment. 
 
 <!-- Add your demo GIF here, for example: ![Bull/Bear Needle demo](media/demo.gif) -->
 
@@ -8,30 +8,29 @@ A desk gauge that shows how the stock market is doing today, with no screen to r
 
 ## Design goals
 
-- Make the market's direction readable at a glance from across the room.
-- Turn a number you would normally check on a phone into a calm physical object.
-- Let the servo horn carry the meaning itself: it is one candle from a stock chart, and it leans toward the bull or the bear.
+- See how the market is doing without checking your phone or computer. 
+- Turns the price of the market, which on is own is just an arbitrary number, into the overall market sentiment of the day. 
 
 ## Parts
 
-- LilyGO TTGO T-Display (ESP32 with a 240 x 135 screen)
+- LilyGO TTGO T-Display ESP32
 - SG90 micro servo
 - 3 male-to-female jumper wires
-- USB-C cable that carries data
-- 3D printed stand, dial plate and servo horn (see below)
+- USB-C cable 
+- 3D printed stand, dial plate and servo horn
 
-## What is in this repo
+## Files and what they do 
 
 | Path | What it is |
 |---|---|
-| `BullBearNeedle/BullBearNeedle.ino` | The Arduino sketch |
-| `BullBearNeedle/secrets.example.h` | Template for your WiFi name, password and API key |
-| `cad/print_plate.stl` | Dial plate and horn laid out together for one print job |
+| `BullBearNeedle/BullBearNeedle.ino` | Arduino sketch |
+| `BullBearNeedle/secrets.example.h` | Template for parts that are customized, such as your WiFi name, password and API key |
+| `cad/print_plate.stl` | Dial plate and horn, compressed into one file so only one print job|
 | `cad/horn.stl`, `cad/dial_plate.stl` | The two parts on their own |
 | `cad/horn.step`, `cad/dial_plate.step` | Editable versions for Onshape or Fusion 360 |
 | `cad/build_cad.py` | The script that generates all of the CAD files |
 
-The stand is the class file for Module 4 and is not included here.
+The stand is the class file https://drive.google.com/drive/recent?dmr=1&ec=wgc-drive-hero-goto 
 
 ## Build it
 
