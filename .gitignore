@@ -1,0 +1,6 @@
+# Never commit real WiFi details or API keys
+BullBearNeedle/secrets.h
+
+# OS and editor clutter
+.DS_Store
+*.swp
