@@ -2,7 +2,9 @@
 
 A desk gauge that shows how the stock market is doing today, with no screen to read. An ESP32 fetches the S&P 500's percent change for the day and a servo swings a candlestick-shaped needle between BEAR and BULL on a 3D printed dial. The built-in display shows the ticker, price and exact percent change.
 
-<!-- Add your demo GIF here, for example: ![Bull/Bear Needle demo](media/demo.gif) -->
+![The needle sweeping between BEAR and BULL in demo mode](media/demo.gif)
+
+*Demo mode, shown at 2x speed.*
 
 ![The dial plate and candlestick horn on the class stand](cad/assembly_preview.png)
 
