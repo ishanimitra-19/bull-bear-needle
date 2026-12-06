@@ -87,14 +87,7 @@ Press the board's left button for demo mode. The needle sweeps through sample va
 4. The servo eases the needle to the new angle and the display updates.
 5. When the market is closed, the needle holds the last reading and the display says so.
 
-## Changing the CAD
 
-Every dimension is a named value at the top of `cad/build_cad.py`. Change a value, then run:
-
-```
-pip install cadquery
-python3 cad/build_cad.py
-```
 
 ## Credits
 
