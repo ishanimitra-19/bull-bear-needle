@@ -31,25 +31,21 @@ The stand is the class file https://drive.google.com/drive/recent?dmr=1&ec=wgc-d
 
 
 
-## Build it
+## Steps to build 
 
 ### 1. Print
 
-- Print the class stand with the class settings.
-- Print `cad/print_plate.stl` as it is: both parts are already face down, so no supports are needed. Use 100% infill so the horn is strong.
+- Print the class stand with the class STL file 
+- Print the CAD files with a 3D printer, using an infill of 67. 
 
-### 2. Set up Arduino IDE
+### 2. Set up in Arduino 
 
-- Install the **esp32** boards package (tested on 2.0.17) and pick **ESP32 Dev Module**.
 - Install three libraries: **ArduinoJson**, **ESP32Servo** and **TFT_eSPI**.
-- In `TFT_eSPI/User_Setup_Select.h`, comment out `#include <User_Setup.h>` and uncomment `#include <User_Setups/Setup25_TTGO_T_Display.h>`.
-- If uploads fail partway, set **Tools > Upload Speed** to 115200.
-
-### 3. Add your WiFi and API key
-
-- Get a free API key from [Finnhub](https://finnhub.io).
+- Change upload speed to 115200
+- Change the Wifi and API key to your own, free API key from [Finnhub](https://finnhub.io).
 - Copy `secrets.example.h` to `secrets.h` in the same folder and fill in your WiFi name, password and key. `secrets.h` is in `.gitignore`, so it stays off GitHub.
-- The ESP32 only joins 2.4 GHz networks without a login page. A phone hotspot works.
+- If you are using a personal hotspot, change the Wifi setting to "Maximize compatibility" 
+
 
 ### 4. Wire the servo
 
@@ -61,22 +57,20 @@ Unplug the USB cable first. The servo's plug stays as it is; push one jumper wir
 | Red | `5V` |
 | Orange | `32` |
 
-Check each wire against the labels printed on the board before you plug in. Swapping red and brown shorts the power. To use a different signal pin, change `SERVO_PIN` in the sketch.
+Swapping red and brown shorts the power. To use a different signal pin, change `SERVO_PIN` in the sketch.
 
 ### 5. Assemble
 
-1. Slide the servo into the stand's column with the shaft facing the front.
-2. Clip the dial plate onto the front of the column, BEAR on the left, so the shaft pokes through the opening.
+1. Slide the servo into the stand's column. 
+2. Clip the dial plate onto the front of the column. 
 3. Set the board in the top holder.
 4. Upload the sketch. With no WiFi the servo sits at its center position.
-5. Press the horn onto the shaft with the long wick pointing straight up, then add the servo's small screw if it is loose.
+5. Press the horn onto the shaft with the long wick pointing straight up. 
 
 ### 6. Test
 
 Press the board's left button for demo mode. The needle sweeps through sample values so you can check it without waiting for the market.
 
-- Needle swings the wrong way: flip `SERVO_REVERSED`.
-- Needle is not straight up at 0%: adjust `SERVO_TRIM_DEG`.
 
 ## How it works
 
@@ -86,15 +80,7 @@ Press the board's left button for demo mode. The needle sweeps through sample va
 4. The servo eases the needle to the new angle and the display updates.
 5. When the market is closed, the needle holds the last reading and the display says so.
 
-## Changing the CAD
-
-Every dimension is a named value at the top of `cad/build_cad.py`. Change a value, then run:
-
-```
-pip install cadquery
-python3 cad/build_cad.py
-```
 
 ## Credits
 
-Built for Module 4, Tangible Notification System. The stand is the class design. The code and CAD were developed with help from Claude (Anthropic).
+Built for Module 4, Tangible Notification System. The stand is the class design. The code and CAD were developed with help Claude Fable 5.2
