@@ -15,7 +15,6 @@ Inspired by ticker tape, this is how to build a desk gauge that shows how the ma
 - USB-C cable 
 - 3D printed stand, dial plate and servo horn
 
-
 ## Files and what they do 
 
 | Path | What it is |
@@ -66,10 +65,6 @@ Swapping red and brown shorts the power. To use a different signal pin, change `
 3. Set the board in the top holder.
 4. Upload the sketch. With no WiFi the servo sits at its center position.
 5. Press the horn onto the shaft with the long wick pointing straight up. 
-
-### 6. Test
-
-Press the board's left button for demo mode. The needle sweeps through sample values so you can check it without waiting for the market.
 
 
 ## How it works
